@@ -75,8 +75,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://poppler.freedesktop.org/poppler-26.11.0.tar.xz",
-                    "sha256": "41c32680160addf5a8dd7a830e4869c01e9f6bee1abb91e44fabd1ba9d7828fb",
+                    "url": "https://poppler.freedesktop.org/poppler-26.12.0.tar.xz",
+                    "sha256": "1c15f3b4ce790e30bc3c4d32d98efb068a4d48701820ea377d257ced083be024",
                     "x-checker-data": {
                         "is-important": true,
                         "type": "anitya",
@@ -147,8 +147,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.gnome.org/sources/gspell/1.14/gspell-1.14.5.tar.xz",
-                    "sha256": "788783b56fc3d03283b3aa29302d0b958aeca88835e10b1ec61f19e0efc7e8a4",
+                    "url": "https://download.gnome.org/sources/gspell/1.14/gspell-1.14.6.tar.xz",
+                    "sha256": "d02a6f1ff3cf324798f184062a6777302ef4b325deab277d8469d3816c69282d",
                     "x-checker-data": {
                         "type": "gnome",
                         "name": "gspell"
@@ -206,8 +206,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.gnome.org/sources/evince/48/evince-48.5.tar.xz",
-                    "sha256": "0c7aba9485d0b6fb9f3e0ee75be916544744dc2ed9d58a2f9936a2e0434ac4a6",
+                    "url": "https://download.gnome.org/sources/evince/48/evince-48.7.tar.xz",
+                    "sha256": "a8f2a33fd417a9def45373ed2254a3129c702731115682471b457da047b6b830",
                     "git-init": true,
                     "x-checker-data": {
                         "is-main-source": true,
